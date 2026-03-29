@@ -1,0 +1,17 @@
+# Build artifacts
+KIMIBOT/build/
+KIMIBOT/dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archives
+*.rar
+*.zip
+
+# IDE
+.vscode/
+.idea/
